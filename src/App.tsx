@@ -222,7 +222,7 @@ function App() {
     <div 
       className="w-screen h-screen flex items-center justify-center bg-cover bg-center bg-no-repeat font-light relative overflow-hidden"
       style={{ 
-        backgroundImage: `url(/bg.jpg)` 
+        backgroundImage: `url(${import.meta.env.BASE_URL}bg.jpg)`
       }}
     >
       <GlassControlPanel
